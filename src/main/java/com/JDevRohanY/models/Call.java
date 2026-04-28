@@ -6,7 +6,7 @@ import lombok.Setter;
 @Getter
 @Setter
 public class Call extends BaseModel{
-    long agentId;
+    String agentId;
     long customerId;
     int durationSeconds;
     CallSentiments callSentiments;

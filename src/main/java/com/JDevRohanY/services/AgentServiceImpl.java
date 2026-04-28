@@ -20,7 +20,7 @@ public class AgentServiceImpl implements AgentService {
     }
 
     @Override
-    public Agent updateStatus(long id, AgentStatus agentStatus) {
+    public Agent updateStatus(String id, AgentStatus agentStatus) {
         return agentRepository.updateStatus(id, agentStatus);
     }
 }

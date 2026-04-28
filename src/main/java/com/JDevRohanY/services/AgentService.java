@@ -7,5 +7,5 @@ import org.springframework.stereotype.Service;
 public interface AgentService {
     Agent registerAgent(String name, String email);
 
-    Agent updateStatus(long id, AgentStatus agentStatus);
+    Agent updateStatus(String id, AgentStatus agentStatus);
 }

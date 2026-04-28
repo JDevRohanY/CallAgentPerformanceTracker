@@ -8,7 +8,7 @@ import java.util.Date;
 @Getter
 @Setter
 public class BaseModel {
-    long id;
+    String id;
     Date createdAt;
     Date updateAt;
 }
