@@ -1,7 +1,6 @@
 package com.JDevRohanY.repositories;
 
 import com.JDevRohanY.models.Call;
-import com.JDevRohanY.models.CallSentiments;
 import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
